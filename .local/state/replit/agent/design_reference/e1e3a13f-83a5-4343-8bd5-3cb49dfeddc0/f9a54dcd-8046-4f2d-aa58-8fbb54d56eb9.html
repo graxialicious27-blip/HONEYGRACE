@@ -1,0 +1,772 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Silent Spark Press - Literary Publishers</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'literary-dark': '#1a1a1a',
+                        'literary-brown': '#8b4513',
+                        'literary-gold': '#d4af37',
+                        'literary-cream': '#f8f6f0',
+                        'literary-gray': '#6b7280'
+                    },
+                    fontFamily: {
+                        'heading': ['Playfair Display', 'serif'],
+                        'body': ['Inter', 'sans-serif']
+                    }
+                }
+            }
+        };
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="bg-literary-cream text-literary-dark font-body">
+    
+    <!-- @COMPONENT: Navigation -->
+    <nav class="bg-white shadow-sm border-b border-gray-200 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <h1 class="text-2xl font-heading font-bold text-literary-dark">Silent Spark Press</h1>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#home" class="nav-link text-literary-dark hover:text-literary-brown px-3 py-2 text-sm font-medium transition-colors">Home</a>
+                        <a href="#catalog" class="nav-link text-literary-gray hover:text-literary-brown px-3 py-2 text-sm font-medium transition-colors">Catalog</a>
+                        <a href="#about" class="nav-link text-literary-gray hover:text-literary-brown px-3 py-2 text-sm font-medium transition-colors">About</a>
+                        <a href="#contact" class="nav-link text-literary-gray hover:text-literary-brown px-3 py-2 text-sm font-medium transition-colors">Contact</a>
+                    </div>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-literary-gray hover:text-literary-brown">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="md:hidden hidden">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-white border-t">
+                <a href="#home" class="block px-3 py-2 text-base font-medium text-literary-dark hover:text-literary-brown">Home</a>
+                <a href="#catalog" class="block px-3 py-2 text-base font-medium text-literary-gray hover:text-literary-brown">Catalog</a>
+                <a href="#about" class="block px-3 py-2 text-base font-medium text-literary-gray hover:text-literary-brown">About</a>
+                <a href="#contact" class="block px-3 py-2 text-base font-medium text-literary-gray hover:text-literary-brown">Contact</a>
+            </div>
+        </div>
+    </nav>
+    <!-- @END_COMPONENT: Navigation -->
+
+    <!-- @COMPONENT: Hero Section -->
+    <section id="home" class="relative bg-gradient-to-br from-literary-cream to-white">
+        <!-- A sophisticated library with tall wooden bookshelves and warm lighting -->
+        <div class="absolute inset-0 bg-cover bg-center opacity-10" style="background-image: url('https://images.unsplash.com/photo-1481627834876-b7833e8f5570?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1920&h=1080');"></div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 lg:py-32">
+            <div class="text-center">
+                <h2 class="text-4xl md:text-6xl font-heading font-bold text-literary-dark mb-6 leading-tight">
+                    Where Words <span class="text-literary-brown">Ignite</span> Quiet Revolutions
+                </h2>
+                <p class="text-xl md:text-2xl text-literary-gray mb-8 max-w-3xl mx-auto leading-relaxed">
+                    Curating timeless classics and contemporary voices for the discerning reader. 
+                    Wholesale literary collections for businesses who value exceptional storytelling.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="#catalog" class="bg-literary-brown text-white px-8 py-3 rounded-lg font-medium hover:bg-opacity-90 transition-all duration-300 inline-flex items-center justify-center">
+                        <i class="fas fa-book-open mr-2"></i>
+                        Explore Catalog
+                    </a>
+                    <a href="#contact" class="border-2 border-literary-brown text-literary-brown px-8 py-3 rounded-lg font-medium hover:bg-literary-brown hover:text-white transition-all duration-300 inline-flex items-center justify-center">
+                        <i class="fas fa-envelope mr-2"></i>
+                        Wholesale Inquiry
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Hero Section -->
+
+    <!-- @COMPONENT: Featured Collections -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h3 class="text-3xl md:text-4xl font-heading font-bold text-literary-dark mb-4">Featured Collections</h3>
+                <p class="text-lg text-literary-gray max-w-2xl mx-auto">Discover our carefully curated selections spanning centuries of literary excellence</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Classic Literature Collection -->
+                <div class="bg-literary-cream rounded-xl p-8 text-center hover:shadow-lg transition-shadow duration-300">
+                    <!-- Stack of vintage classic books on a wooden desk -->
+                    <img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&h=300" alt="Classic literature books" class="w-full h-48 object-cover rounded-lg mb-6">
+                    <h4 class="text-2xl font-heading font-semibold text-literary-dark mb-4">Classic Literature</h4>
+                    <p class="text-literary-gray mb-6">Timeless masterpieces from Dickens, Twain, and other literary giants, carefully restored for modern readers.</p>
+                    <div class="text-literary-brown font-medium">15+ Titles Available</div>
+                </div>
+
+                <!-- Contemporary Poetry Collection -->
+                <div class="bg-literary-cream rounded-xl p-8 text-center hover:shadow-lg transition-shadow duration-300">
+                    <!-- Modern poetry books with artistic covers on a minimalist surface -->
+                    <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&h=300" alt="Poetry collections" class="w-full h-48 object-cover rounded-lg mb-6">
+                    <h4 class="text-2xl font-heading font-semibold text-literary-dark mb-4">Contemporary Poetry</h4>
+                    <p class="text-literary-gray mb-6">Vibrant anthologies featuring emerging and established voices in modern poetry and spoken word.</p>
+                    <div class="text-literary-brown font-medium">8+ Collections</div>
+                </div>
+
+                <!-- Travel Narratives Collection -->
+                <div class="bg-literary-cream rounded-xl p-8 text-center hover:shadow-lg transition-shadow duration-300">
+                    <!-- Travel journals and maps spread on a cafe table -->
+                    <img src="https://images.unsplash.com/photo-1488190211105-8b0e65b80b4e?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&h=300" alt="Travel narratives and journals" class="w-full h-48 object-cover rounded-lg mb-6">
+                    <h4 class="text-2xl font-heading font-semibold text-literary-dark mb-4">Travel Narratives</h4>
+                    <p class="text-literary-gray mb-6">Intimate explorations of cities through the stories of their people, culture, and hidden gems.</p>
+                    <div class="text-literary-brown font-medium">Coming Soon</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Featured Collections -->
+
+    <!-- @COMPONENT: Book Catalog -->
+    <section id="catalog" class="py-16 bg-literary-cream">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h3 class="text-3xl md:text-4xl font-heading font-bold text-literary-dark mb-4">Complete Catalog</h3>
+                <p class="text-lg text-literary-gray max-w-2xl mx-auto">Browse our full collection of literary works available for wholesale distribution</p>
+            </div>
+
+            <!-- Category Filter -->
+            <div class="flex flex-wrap justify-center gap-4 mb-12">
+                <button class="category-filter active bg-literary-brown text-white px-6 py-2 rounded-full font-medium transition-all duration-300" data-category="all">All Books</button>
+                <button class="category-filter bg-white text-literary-brown border border-literary-brown px-6 py-2 rounded-full font-medium hover:bg-literary-brown hover:text-white transition-all duration-300" data-category="classics">Classic Literature</button>
+                <button class="category-filter bg-white text-literary-brown border border-literary-brown px-6 py-2 rounded-full font-medium hover:bg-literary-brown hover:text-white transition-all duration-300" data-category="mystery">Mystery & Detective</button>
+                <button class="category-filter bg-white text-literary-brown border border-literary-brown px-6 py-2 rounded-full font-medium hover:bg-literary-brown hover:text-white transition-all duration-300" data-category="adventure">Adventure</button>
+            </div>
+
+            <!-- Books Grid -->
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-6">
+                <!-- @MAP: books.map(book => ( -->
+                
+                <!-- Book: The Sign of Four -->
+                <div class="book-card bg-white rounded-lg shadow-md hover:shadow-xl transition-all duration-300 cursor-pointer" data-category="classics mystery" data-book="sign-of-four">
+                    <div class="aspect-[3/4] overflow-hidden rounded-t-lg">
+                        <img src="https://cdn.shopify.com/s/files/1/0729/8580/4836/files/thesignoffour.png?v=1754715816" alt="The Sign of Four" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" data-mock="true">
+                    </div>
+                    <div class="p-4">
+                        <h4 class="font-heading font-semibold text-literary-dark mb-2 line-clamp-2">The Sign of Four</h4>
+                        <p class="text-sm text-literary-gray mb-3 line-clamp-3">Arthur Conan Doyle's thrilling Sherlock Holmes mystery featuring a complex treasure hunt and exotic adventure across London and beyond.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs text-literary-brown font-medium">Classic Mystery</span>
+                            <button class="text-literary-brown hover:text-literary-dark transition-colors" data-implementation="Show book details modal">
+                                <i class="fas fa-info-circle"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Book: The Reign of Greed -->
+                <div class="book-card bg-white rounded-lg shadow-md hover:shadow-xl transition-all duration-300 cursor-pointer" data-category="classics" data-book="reign-of-greed">
+                    <div class="aspect-[3/4] overflow-hidden rounded-t-lg">
+                        <img src="https://cdn.shopify.com/s/files/1/0729/8580/4836/files/The_Reign_of_Greed.png?v=1754688403" alt="The Reign of Greed" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" data-mock="true">
+                    </div>
+                    <div class="p-4">
+                        <h4 class="font-heading font-semibold text-literary-dark mb-2 line-clamp-2">The Reign of Greed</h4>
+                        <p class="text-sm text-literary-gray mb-3 line-clamp-3">José Rizal's powerful political novel examining colonial corruption and social injustice in 19th-century Philippines.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs text-literary-brown font-medium">Political Fiction</span>
+                            <button class="text-literary-brown hover:text-literary-dark transition-colors" data-implementation="Show book details modal">
+                                <i class="fas fa-info-circle"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Book: The Putnam Tradition -->
+                <div class="book-card bg-white rounded-lg shadow-md hover:shadow-xl transition-all duration-300 cursor-pointer" data-category="classics" data-book="putnam-tradition">
+                    <div class="aspect-[3/4] overflow-hidden rounded-t-lg">
+                        <img src="https://cdn.shopify.com/s/files/1/0729/8580/4836/files/The_Putnam_Tradition.png?v=1754688403" alt="The Putnam Tradition" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" data-mock="true">
+                    </div>
+                    <div class="p-4">
+                        <h4 class="font-heading font-semibold text-literary-dark mb-2 line-clamp-2">The Putnam Tradition</h4>
+                        <p class="text-sm text-literary-gray mb-3 line-clamp-3">A comprehensive exploration of American publishing heritage and the literary traditions that shaped modern storytelling.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs text-literary-brown font-medium">Literary History</span>
+                            <button class="text-literary-brown hover:text-literary-dark transition-colors" data-implementation="Show book details modal">
+                                <i class="fas fa-info-circle"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Book: The Old Curiosity Shop -->
+                <div class="book-card bg-white rounded-lg shadow-md hover:shadow-xl transition-all duration-300 cursor-pointer" data-category="classics" data-book="curiosity-shop">
+                    <div class="aspect-[3/4] overflow-hidden rounded-t-lg">
+                        <img src="https://cdn.shopify.com/s/files/1/0729/8580/4836/files/The_Old_Curiosity_Shop.png?v=1754688403" alt="The Old Curiosity Shop" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" data-mock="true">
+                    </div>
+                    <div class="p-4">
+                        <h4 class="font-heading font-semibold text-literary-dark mb-2 line-clamp-2">The Old Curiosity Shop</h4>
+                        <p class="text-sm text-literary-gray mb-3 line-clamp-3">Charles Dickens' beloved tale of Little Nell and her grandfather's adventures through Victorian England's colorful landscape.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs text-literary-brown font-medium">Victorian Fiction</span>
+                            <button class="text-literary-brown hover:text-literary-dark transition-colors" data-implementation="Show book details modal">
+                                <i class="fas fa-info-circle"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Book: The Scarlet Letter -->
+                <div class="book-card bg-white rounded-lg shadow-md hover:shadow-xl transition-all duration-300 cursor-pointer" data-category="classics" data-book="scarlet-letter">
+                    <div class="aspect-[3/4] overflow-hidden rounded-t-lg">
+                        <img src="https://cdn.shopify.com/s/files/1/0729/8580/4836/files/the_scarlet_letter.png?v=1754688403" alt="The Scarlet Letter" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" data-mock="true">
+                    </div>
+                    <div class="p-4">
+                        <h4 class="font-heading font-semibold text-literary-dark mb-2 line-clamp-2">The Scarlet Letter</h4>
+                        <p class="text-sm text-literary-gray mb-3 line-clamp-3">Nathaniel Hawthorne's masterpiece exploring themes of guilt, redemption, and society in Puritan New England.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs text-literary-brown font-medium">American Classic</span>
+                            <button class="text-literary-brown hover:text-literary-dark transition-colors" data-implementation="Show book details modal">
+                                <i class="fas fa-info-circle"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Book: The Secret Garden -->
+                <div class="book-card bg-white rounded-lg shadow-md hover:shadow-xl transition-all duration-300 cursor-pointer" data-category="classics" data-book="secret-garden">
+                    <div class="aspect-[3/4] overflow-hidden rounded-t-lg">
+                        <img src="https://cdn.shopify.com/s/files/1/0729/8580/4836/files/the_secret_garden.png?v=1754688403" alt="The Secret Garden" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" data-mock="true">
+                    </div>
+                    <div class="p-4">
+                        <h4 class="font-heading font-semibold text-literary-dark mb-2 line-clamp-2">The Secret Garden</h4>
+                        <p class="text-sm text-literary-gray mb-3 line-clamp-3">Frances Hodgson Burnett's timeless story of transformation, friendship, and the healing power of nature.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs text-literary-brown font-medium">Children's Classic</span>
+                            <button class="text-literary-brown hover:text-literary-dark transition-colors" data-implementation="Show book details modal">
+                                <i class="fas fa-info-circle"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Book: The Scarlet Pimpernel -->
+                <div class="book-card bg-white rounded-lg shadow-md hover:shadow-xl transition-all duration-300 cursor-pointer" data-category="adventure" data-book="scarlet-pimpernel">
+                    <div class="aspect-[3/4] overflow-hidden rounded-t-lg">
+                        <img src="https://cdn.shopify.com/s/files/1/0729/8580/4836/files/The_Scarlet_Pimpernel.png?v=1754688403" alt="The Scarlet Pimpernel" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" data-mock="true">
+                    </div>
+                    <div class="p-4">
+                        <h4 class="font-heading font-semibold text-literary-dark mb-2 line-clamp-2">The Scarlet Pimpernel</h4>
+                        <p class="text-sm text-literary-gray mb-3 line-clamp-3">Baroness Orczy's thrilling tale of intrigue, romance, and heroism during the French Revolution.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs text-literary-brown font-medium">Historical Adventure</span>
+                            <button class="text-literary-brown hover:text-literary-dark transition-colors" data-implementation="Show book details modal">
+                                <i class="fas fa-info-circle"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Book: The Planet Savers -->
+                <div class="book-card bg-white rounded-lg shadow-md hover:shadow-xl transition-all duration-300 cursor-pointer" data-category="adventure" data-book="planet-savers">
+                    <div class="aspect-[3/4] overflow-hidden rounded-t-lg">
+                        <img src="https://cdn.shopify.com/s/files/1/0729/8580/4836/files/The_Planet_Savers.png?v=1754688403" alt="The Planet Savers" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" data-mock="true">
+                    </div>
+                    <div class="p-4">
+                        <h4 class="font-heading font-semibold text-literary-dark mb-2 line-clamp-2">The Planet Savers</h4>
+                        <p class="text-sm text-literary-gray mb-3 line-clamp-3">Marion Zimmer Bradley's science fiction adventure exploring themes of identity and survival on an alien world.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs text-literary-brown font-medium">Science Fiction</span>
+                            <button class="text-literary-brown hover:text-literary-dark transition-colors" data-implementation="Show book details modal">
+                                <i class="fas fa-info-circle"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Book: The Republic -->
+                <div class="book-card bg-white rounded-lg shadow-md hover:shadow-xl transition-all duration-300 cursor-pointer" data-category="classics" data-book="republic">
+                    <div class="aspect-[3/4] overflow-hidden rounded-t-lg">
+                        <img src="https://cdn.shopify.com/s/files/1/0729/8580/4836/files/the_republic.png?v=1754688403" alt="The Republic" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" data-mock="true">
+                    </div>
+                    <div class="p-4">
+                        <h4 class="font-heading font-semibold text-literary-dark mb-2 line-clamp-2">The Republic</h4>
+                        <p class="text-sm text-literary-gray mb-3 line-clamp-3">Plato's foundational work on justice, government, and the ideal state - essential reading for understanding Western philosophy.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs text-literary-brown font-medium">Philosophy</span>
+                            <button class="text-literary-brown hover:text-literary-dark transition-colors" data-implementation="Show book details modal">
+                                <i class="fas fa-info-circle"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Book: The Queen of Hearts -->
+                <div class="book-card bg-white rounded-lg shadow-md hover:shadow-xl transition-all duration-300 cursor-pointer" data-category="mystery" data-book="queen-hearts">
+                    <div class="aspect-[3/4] overflow-hidden rounded-t-lg">
+                        <img src="https://cdn.shopify.com/s/files/1/0729/8580/4836/files/the_queen_of_hearts.png?v=1754688403" alt="The Queen of Hearts" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" data-mock="true">
+                    </div>
+                    <div class="p-4">
+                        <h4 class="font-heading font-semibold text-literary-dark mb-2 line-clamp-2">The Queen of Hearts</h4>
+                        <p class="text-sm text-literary-gray mb-3 line-clamp-3">Wilkie Collins' collection of interconnected tales featuring mystery, romance, and Victorian intrigue.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs text-literary-brown font-medium">Mystery Collection</span>
+                            <button class="text-literary-brown hover:text-literary-dark transition-colors" data-implementation="Show book details modal">
+                                <i class="fas fa-info-circle"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Book: The Right Time -->
+                <div class="book-card bg-white rounded-lg shadow-md hover:shadow-xl transition-all duration-300 cursor-pointer" data-category="classics" data-book="right-time">
+                    <div class="aspect-[3/4] overflow-hidden rounded-t-lg">
+                        <img src="https://cdn.shopify.com/s/files/1/0729/8580/4836/files/The_Right_Time.png?v=1754688403" alt="The Right Time" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" data-mock="true">
+                    </div>
+                    <div class="p-4">
+                        <h4 class="font-heading font-semibold text-literary-dark mb-2 line-clamp-2">The Right Time</h4>
+                        <p class="text-sm text-literary-gray mb-3 line-clamp-3">A compelling narrative exploring timing, destiny, and the crucial moments that shape our lives and relationships.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs text-literary-brown font-medium">Contemporary Fiction</span>
+                            <button class="text-literary-brown hover:text-literary-dark transition-colors" data-implementation="Show book details modal">
+                                <i class="fas fa-info-circle"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Book: The Red Badge of Courage -->
+                <div class="book-card bg-white rounded-lg shadow-md hover:shadow-xl transition-all duration-300 cursor-pointer" data-category="classics" data-book="red-badge">
+                    <div class="aspect-[3/4] overflow-hidden rounded-t-lg">
+                        <img src="https://cdn.shopify.com/s/files/1/0729/8580/4836/files/The_Red_Badge_of_Courage-_An_Episode_of_the_American_Civil_War.png?v=1754688403" alt="The Red Badge of Courage" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" data-mock="true">
+                    </div>
+                    <div class="p-4">
+                        <h4 class="font-heading font-semibold text-literary-dark mb-2 line-clamp-2">The Red Badge of Courage</h4>
+                        <p class="text-sm text-literary-gray mb-3 line-clamp-3">Stephen Crane's powerful Civil War novel examining courage, cowardice, and the psychological realities of combat.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs text-literary-brown font-medium">War Literature</span>
+                            <button class="text-literary-brown hover:text-literary-dark transition-colors" data-implementation="Show book details modal">
+                                <i class="fas fa-info-circle"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- @END_MAP )) -->
+            </div>
+
+            <!-- Load More Button -->
+            <div class="text-center mt-12">
+                <button class="bg-literary-brown text-white px-8 py-3 rounded-lg font-medium hover:bg-opacity-90 transition-all duration-300" data-implementation="Load more books from catalog">
+                    <i class="fas fa-plus mr-2"></i>
+                    Load More Books
+                </button>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Book Catalog -->
+
+    <!-- @COMPONENT: About Section -->
+    <section id="about" class="py-16 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h3 class="text-3xl md:text-4xl font-heading font-bold text-literary-dark mb-4">About Silent Spark Press</h3>
+                <p class="text-xl text-literary-gray">Where literature meets legacy</p>
+            </div>
+            
+            <div class="prose prose-lg max-w-none">
+                <div class="grid md:grid-cols-2 gap-12 items-center mb-12">
+                    <div>
+                        <p class="text-lg text-literary-gray leading-relaxed mb-6">
+                            At Silent Spark Press, we believe that the written word possesses the extraordinary power to kindle quiet revolutions within the hearts and minds of readers. Whether through the enduring wisdom of a timeless classic or the raw, resonant voice of a contemporary poet, our mission centers on illuminating the stories that move us—transcending boundaries of time, culture, and geography.
+                        </p>
+                        <p class="text-lg text-literary-gray leading-relaxed">
+                            Our commitment extends beyond mere publishing; we craft literary journeys that resonate across generations.
+                        </p>
+                    </div>
+                    <div>
+                        <!-- Elegant bookstore interior with carefully arranged literature -->
+                        <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" alt="Elegant bookstore interior" class="rounded-xl shadow-lg w-full h-auto">
+                    </div>
+                </div>
+
+                <div class="mb-12">
+                    <h4 class="text-2xl font-heading font-semibold text-literary-dark mb-6">A Bridge Between Timeless and Contemporary</h4>
+                    <p class="text-lg text-literary-gray leading-relaxed mb-6">
+                        Our catalog represents a carefully curated harmony between the traditional and the innovative. We lovingly reintroduce beloved literary classics—featuring masters like Mark Twain, Lewis Carroll, and Bram Stoker—revitalized with care and designed to connect with today's readers while honoring their original spirit. Simultaneously, we champion contemporary voices through vibrant anthologies of poetry and short fiction, providing a platform for both emerging and established writers. These collections are as diverse as they are compelling.
+                    </p>
+                </div>
+
+                <div class="mb-12">
+                    <h4 class="text-2xl font-heading font-semibold text-literary-dark mb-6">Storytelling That Transcends Boundaries</h4>
+                    <p class="text-lg text-literary-gray leading-relaxed mb-6">
+                        We don't simply publish books—we publish transformative journeys. Our travel series revolutionizes what it means to explore a city. Rather than providing standard lists of attractions, we delve deeper—into the stories behind the storefronts, the people behind the cuisine, and the moments that shaped each neighborhood's soul. Through rich narrative and intimate reportage, we invite readers to meet the restaurateurs, artisans, activists, and dreamers who give each city its heartbeat.
+                    </p>
+                </div>
+
+                <div class="bg-literary-cream rounded-xl p-8 mb-12">
+                    <h4 class="text-2xl font-heading font-semibold text-literary-dark mb-6">Why "Silent Spark"?</h4>
+                    <p class="text-lg text-literary-gray leading-relaxed">
+                        The name embodies that rare moment when a quiet sentence ignites a fire within you. A whispered truth. A fleeting insight. A spark of connection. Our goal is to produce books that carry these transformative moments—whether you discover them in the hands of a 19th-century satirist or a 21st-century spoken word poet.
+                    </p>
+                </div>
+
+                <div class="text-center">
+                    <h4 class="text-2xl font-heading font-semibold text-literary-dark mb-6">Join Our Literary Community</h4>
+                    <p class="text-lg text-literary-gray leading-relaxed mb-8">
+                        We're here for the curious. For readers who believe in beauty and depth. For those who seek both the echoes of the past and the voices of the future. Welcome to Silent Spark Press—where every page carries the potential to spark something unforgettable.
+                    </p>
+                    <a href="#contact" class="bg-literary-brown text-white px-8 py-3 rounded-lg font-medium hover:bg-opacity-90 transition-all duration-300 inline-flex items-center">
+                        <i class="fas fa-envelope mr-2"></i>
+                        Get in Touch
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: About Section -->
+
+    <!-- @COMPONENT: Contact Section -->
+    <section id="contact" class="py-16 bg-literary-cream">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h3 class="text-3xl md:text-4xl font-heading font-bold text-literary-dark mb-4">Contact Us</h3>
+                <p class="text-lg text-literary-gray">Connect with our team for wholesale inquiries and collaboration opportunities</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="space-y-8">
+                    <!-- Wholesale Inquiries -->
+                    <div class="bg-white rounded-xl p-6 shadow-sm">
+                        <div class="flex items-center mb-4">
+                            <div class="bg-literary-brown text-white p-3 rounded-lg mr-4">
+                                <i class="fas fa-shopping-cart text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-heading font-semibold text-literary-dark">Wholesale Orders</h4>
+                                <p class="text-literary-gray">Business partnerships and bulk distribution</p>
+                            </div>
+                        </div>
+                        <p class="text-literary-gray mb-4">
+                            For business-related inquiries, wholesale orders, and distribution partnerships, please reach out to our logistics team.
+                        </p>
+                        <a href="mailto:logistics@silentsparkprojects.com" class="text-literary-brown hover:text-literary-dark font-medium transition-colors">
+                            <i class="fas fa-envelope mr-2"></i>
+                            logistics@silentsparkprojects.com
+                        </a>
+                    </div>
+
+                    <!-- Press Inquiries -->
+                    <div class="bg-white rounded-xl p-6 shadow-sm">
+                        <div class="flex items-center mb-4">
+                            <div class="bg-literary-brown text-white p-3 rounded-lg mr-4">
+                                <i class="fas fa-newspaper text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-heading font-semibold text-literary-dark">Press & Media</h4>
+                                <p class="text-literary-gray">Media inquiries and press materials</p>
+                            </div>
+                        </div>
+                        <p class="text-literary-gray mb-4">
+                            For press inquiries, review copies, author interviews, and media collaborations, contact our communications team.
+                        </p>
+                        <a href="mailto:ink@silentsparkprojects.com" class="text-literary-brown hover:text-literary-dark font-medium transition-colors">
+                            <i class="fas fa-envelope mr-2"></i>
+                            ink@silentsparkprojects.com
+                        </a>
+                    </div>
+
+                    <!-- General Inquiries -->
+                    <div class="bg-white rounded-xl p-6 shadow-sm">
+                        <div class="flex items-center mb-4">
+                            <div class="bg-literary-brown text-white p-3 rounded-lg mr-4">
+                                <i class="fas fa-comment-dots text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-heading font-semibold text-literary-dark">General Questions</h4>
+                                <p class="text-literary-gray">All other inquiries and feedback</p>
+                            </div>
+                        </div>
+                        <p class="text-literary-gray mb-4">
+                            For general questions, feedback, submission guidelines, and all other inquiries, we'd love to hear from you.
+                        </p>
+                        <a href="mailto:hello@silentsparkprojects.com" class="text-literary-brown hover:text-literary-dark font-medium transition-colors">
+                            <i class="fas fa-envelope mr-2"></i>
+                            hello@silentsparkprojects.com
+                        </a>
+                    </div>
+                </div>
+
+                <div class="space-y-8">
+                    <!-- Office Image -->
+                    <div class="bg-white rounded-xl p-6 shadow-sm">
+                        <!-- Modern publishing office with books and warm lighting -->
+                        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" alt="Modern publishing office" class="w-full h-64 object-cover rounded-lg mb-6">
+                        <h4 class="text-xl font-heading font-semibold text-literary-dark mb-4">Our Mission</h4>
+                        <p class="text-literary-gray leading-relaxed">
+                            Silent Spark Press is dedicated to fostering a deeper appreciation for literature by connecting timeless stories with contemporary readers through thoughtful curation and professional distribution partnerships.
+                        </p>
+                    </div>
+
+                    <!-- Response Time -->
+                    <div class="bg-white rounded-xl p-6 shadow-sm">
+                        <h4 class="text-xl font-heading font-semibold text-literary-dark mb-4">Response Times</h4>
+                        <div class="space-y-3">
+                            <div class="flex justify-between items-center">
+                                <span class="text-literary-gray">Wholesale Inquiries</span>
+                                <span class="text-literary-brown font-medium">1-2 business days</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span class="text-literary-gray">Press Requests</span>
+                                <span class="text-literary-brown font-medium">2-3 business days</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span class="text-literary-gray">General Questions</span>
+                                <span class="text-literary-brown font-medium">3-5 business days</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Contact Section -->
+
+    <!-- @COMPONENT: Footer -->
+    <footer class="bg-literary-dark text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="md:col-span-2">
+                    <h3 class="text-2xl font-heading font-bold mb-4">Silent Spark Press</h3>
+                    <p class="text-gray-300 leading-relaxed mb-6">
+                        Curating timeless classics and contemporary voices for the discerning reader. 
+                        Professional wholesale literary collections for businesses who value exceptional storytelling.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-300 hover:text-literary-gold transition-colors" aria-label="Twitter">
+                            <i class="fab fa-twitter text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-300 hover:text-literary-gold transition-colors" aria-label="Instagram">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-300 hover:text-literary-gold transition-colors" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-heading font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#catalog" class="text-gray-300 hover:text-literary-gold transition-colors">Catalog</a></li>
+                        <li><a href="#about" class="text-gray-300 hover:text-literary-gold transition-colors">About Us</a></li>
+                        <li><a href="#contact" class="text-gray-300 hover:text-literary-gold transition-colors">Contact</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-literary-gold transition-colors">Wholesale Terms</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-heading font-semibold mb-4">Collections</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-300 hover:text-literary-gold transition-colors">Classic Literature</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-literary-gold transition-colors">Contemporary Poetry</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-literary-gold transition-colors">Mystery & Detective</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-literary-gold transition-colors">Travel Narratives</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-8 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-300 text-sm">&copy; 2024 Silent Spark Press. All rights reserved.</p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="#" class="text-gray-300 hover:text-literary-gold text-sm transition-colors">Privacy Policy</a>
+                    <a href="#" class="text-gray-300 hover:text-literary-gold text-sm transition-colors">Terms of Service</a>
+                    <a href="#" class="text-gray-300 hover:text-literary-gold text-sm transition-colors">Wholesale Agreement</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- @END_COMPONENT: Footer -->
+
+    <!-- @COMPONENT: Book Detail Modal -->
+    <div id="book-modal" class="fixed inset-0 bg-black bg-opacity-50 hidden z-50" data-implementation="Modal for showing detailed book information">
+        <div class="flex items-center justify-center min-h-screen px-4">
+            <div class="bg-white rounded-xl max-w-2xl w-full max-h-[90vh] overflow-y-auto">
+                <div class="p-6">
+                    <div class="flex justify-between items-start mb-6">
+                        <h3 class="text-2xl font-heading font-bold text-literary-dark" id="modal-title">Book Title</h3>
+                        <button id="close-modal" class="text-literary-gray hover:text-literary-dark transition-colors">
+                            <i class="fas fa-times text-xl"></i>
+                        </button>
+                    </div>
+                    
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <img id="modal-image" src="" alt="" class="w-full h-auto rounded-lg shadow-md">
+                        </div>
+                        <div>
+                            <div class="mb-4">
+                                <span id="modal-category" class="bg-literary-brown text-white px-3 py-1 rounded-full text-sm font-medium"></span>
+                            </div>
+                            <p id="modal-description" class="text-literary-gray leading-relaxed mb-6"></p>
+                            
+                            <div class="space-y-4">
+                                <div>
+                                    <h4 class="font-semibold text-literary-dark mb-2">Wholesale Information</h4>
+                                    <p class="text-sm text-literary-gray">This title is available for wholesale distribution. Contact our logistics team for pricing and minimum order quantities.</p>
+                                </div>
+                                
+                                <a href="mailto:logistics@silentsparkprojects.com" class="bg-literary-brown text-white px-6 py-3 rounded-lg font-medium hover:bg-opacity-90 transition-all duration-300 inline-flex items-center">
+                                    <i class="fas fa-envelope mr-2"></i>
+                                    Request Wholesale Info
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- @END_COMPONENT: Book Detail Modal -->
+
+    <script>
+        (function() {
+            // Mobile menu toggle
+            const mobileMenuButton = document.getElementById('mobile-menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+            
+            mobileMenuButton?.addEventListener('click', function() {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            // Category filtering
+            const categoryFilters = document.querySelectorAll('.category-filter');
+            const bookCards = document.querySelectorAll('.book-card');
+            
+            categoryFilters.forEach(filter => {
+                filter.addEventListener('click', function() {
+                    const category = this.dataset.category;
+                    
+                    // Update active filter
+                    categoryFilters.forEach(f => {
+                        f.classList.remove('active', 'bg-literary-brown', 'text-white');
+                        f.classList.add('bg-white', 'text-literary-brown', 'border', 'border-literary-brown');
+                    });
+                    this.classList.add('active', 'bg-literary-brown', 'text-white');
+                    this.classList.remove('bg-white', 'text-literary-brown', 'border', 'border-literary-brown');
+                    
+                    // Filter books
+                    bookCards.forEach(card => {
+                        if (category === 'all' || card.dataset.category.includes(category)) {
+                            card.style.display = 'block';
+                        } else {
+                            card.style.display = 'none';
+                        }
+                    });
+                });
+            });
+
+            // Book modal functionality
+            const modal = document.getElementById('book-modal');
+            const closeModal = document.getElementById('close-modal');
+            const modalTitle = document.getElementById('modal-title');
+            const modalImage = document.getElementById('modal-image');
+            const modalCategory = document.getElementById('modal-category');
+            const modalDescription = document.getElementById('modal-description');
+
+            // Book data for modal display
+            const bookData = {
+                'sign-of-four': {
+                    title: 'The Sign of Four',
+                    category: 'Classic Mystery',
+                    description: 'Arthur Conan Doyle\'s second Sherlock Holmes novel presents a complex treasure hunt mystery that takes readers from the foggy streets of London to the exotic landscapes of colonial India. When Mary Morstan seeks Holmes\' help regarding her father\'s mysterious disappearance and a strange annual gift of pearls, the detective and Watson find themselves entangled in a web of greed, betrayal, and murder spanning decades. This masterfully crafted tale showcases Doyle\'s ability to blend logical deduction with thrilling adventure, while exploring themes of empire, justice, and the consequences of past actions.',
+                    image: 'https://cdn.shopify.com/s/files/1/0729/8580/4836/files/thesignoffour.png?v=1754715816'
+                },
+                'reign-of-greed': {
+                    title: 'The Reign of Greed',
+                    category: 'Political Fiction',
+                    description: 'José Rizal\'s powerful sequel to "Noli Me Tangere" delivers a searing indictment of colonial corruption and social injustice in 19th-century Philippines. Through the character of Simoun, a mysterious jeweler plotting revolution, Rizal exposes the systemic oppression and moral decay that characterized Spanish colonial rule. This politically charged novel explores themes of revolution, reform, and the price of social change, while painting a vivid portrait of a society on the brink of transformation. Rizal\'s masterwork remains essential reading for understanding the complexities of colonial resistance and the birth of Filipino nationalism.',
+                    image: 'https://cdn.shopify.com/s/files/1/0729/8580/4836/files/The_Reign_of_Greed.png?v=1754688403'
+                }
+                // TODO: Add data for all other books
+            };
+
+            // Open modal when book card is clicked
+            bookCards.forEach(card => {
+                card.addEventListener('click', function() {
+                    const bookId = this.dataset.book;
+                    const book = bookData[bookId];
+                    
+                    if (book) {
+                        modalTitle.textContent = book.title;
+                        modalImage.src = book.image;
+                        modalImage.alt = book.title;
+                        modalCategory.textContent = book.category;
+                        modalDescription.textContent = book.description;
+                        modal.classList.remove('hidden');
+                        document.body.style.overflow = 'hidden';
+                    }
+                });
+            });
+
+            // Close modal
+            closeModal?.addEventListener('click', function() {
+                modal.classList.add('hidden');
+                document.body.style.overflow = 'auto';
+            });
+
+            // Close modal when clicking outside
+            modal?.addEventListener('click', function(e) {
+                if (e.target === this) {
+                    this.classList.add('hidden');
+                    document.body.style.overflow = 'auto';
+                }
+            });
+
+            // Smooth scrolling for navigation links
+            const navLinks = document.querySelectorAll('a[href^="#"]');
+            navLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({ behavior: 'smooth' });
+                        // Close mobile menu if open
+                        mobileMenu.classList.add('hidden');
+                    }
+                });
+            });
+
+            // Update active navigation link on scroll
+            window.addEventListener('scroll', function() {
+                const sections = document.querySelectorAll('section[id]');
+                const navLinks = document.querySelectorAll('.nav-link');
+                
+                let currentSection = '';
+                sections.forEach(section => {
+                    const rect = section.getBoundingClientRect();
+                    if (rect.top <= 100 && rect.bottom >= 100) {
+                        currentSection = section.id;
+                    }
+                });
+
+                navLinks.forEach(link => {
+                    link.classList.remove('text-literary-brown');
+                    link.classList.add('text-literary-gray');
+                    if (link.getAttribute('href') === `#${currentSection}`) {
+                        link.classList.add('text-literary-brown');
+                        link.classList.remove('text-literary-gray');
+                    }
+                });
+            });
+
+            // TODO: Implement load more functionality for catalog
+            // TODO: Add book search and sorting functionality
+            // TODO: Implement responsive image loading
+        })();
+    </script>
+</body>
+</html>
